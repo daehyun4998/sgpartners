@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daehyun4998.github.io/sgpartners/sitemap.xml
